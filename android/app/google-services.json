@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "703799576540",
+    "project_id": "ifkatest",
+    "storage_bucket": "ifkatest.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703799576540:android:915135340f11401a9e7119",
+        "android_client_info": {
+          "package_name": "com.ifka"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "703799576540-snl4tn9t27prsjjevv6ufo7aji5gs0f9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ifka",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "703799576540-h1r71tf93ic73fg40fqmadf12efjii58.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfpd_6Q6mrKos5wvX1yvuAVMOWLmFxBFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "703799576540-h1r71tf93ic73fg40fqmadf12efjii58.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
